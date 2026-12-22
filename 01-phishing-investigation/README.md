@@ -13,4 +13,4 @@ Text editor, header analyzer, VirusTotal, urlscan.io, CyberChef
 4. Verdict and response
 
 ## Status
-In progress
+Completed. See the [incident report](incident-report.md).

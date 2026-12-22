@@ -31,3 +31,11 @@ at a R$100,000 prize and asked the reader to click a button.
 3. Check proxy/DNS logs for users who visited the link
 4. If anyone entered details, reset passwords and contact the card issuer
 5. Escalate to L2 if any click or data entry is found
+
+## Screenshots
+
+### VirusTotal
+![VirusTotal result](virustotal.png)
+
+### AbuseIPDB
+![AbuseIPDB result](abuseipdb.png)
